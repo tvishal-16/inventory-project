@@ -1,0 +1,98 @@
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background: #080d19;
+    border-right: 1px solid rgba(255,255,255,0.06);
+    padding: 25px 15px;
+    position: fixed;
+    left: 0;
+    top: 0;
+  }
+  
+  .logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+  
+  .logo span {
+    color: #00eaff;
+  }
+  
+  /* Menu links */
+  .menu-item {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 500;
+    color: #ccd6f6;
+    padding: 12px 16px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-bottom: 10px;
+    position: relative;
+    overflow: hidden;
+    transition: 0.25s;
+  }
+  
+  /* Icon style */
+  .menu-item i {
+    margin-right: 10px;
+    font-size: 18px;
+    transition: 0.25s;
+  }
+  
+  /* Hover glow effect */
+  .menu-item:hover {
+    background: rgba(0,255,200,0.10);
+    color: #00ffe5;
+    transform: translateX(6px);
+  }
+  
+  .menu-item:hover i {
+    color: #00ffe5;
+    transform: scale(1.2);
+  }
+  
+  /* Active route highlight */
+  .menu-item.active {
+    background: rgba(0, 255, 200, 0.15);
+    border-left: 3px solid #00ffd5;
+    color: #00ffd5;
+    font-weight: 600;
+  }
+  
+  /* Animated left glow bar */
+  .menu-item.active::before {
+    content: "";
+    position: absolute;
+    left: -5px;
+    top: 0;
+    width: 5px;
+    height: 100%;
+    background: #00ffe0;
+    box-shadow: 0 0 12px #00ffe0;
+    animation: glowPulse 1.6s infinite alternate;
+  }
+  
+  @keyframes glowPulse {
+    0% { opacity: 0.5; }
+    100% { opacity: 1; }
+  }
+  
+  /* Logout button */
+  .logout {
+    margin-top: 20px;
+    background: rgba(255, 0, 0, 0.1);
+    color: #ff6b6b;
+  }
+  
+  .logout:hover {
+    background: rgba(255, 0, 0, 0.2);
+    color: #ff0000;
+    transform: translateX(6px);
+  }
+  
